@@ -17,8 +17,10 @@ lake env lean --trust=0 FORM21572.lean
 
 The main declarations are `Form21572.sufficientRegion_stable`, `Form21572.shaikhetRegion_ssubset`, `Form21572.strictly_beyond_old` and `Form21572.exists_solution_of_interval_history`. The catalog checker verified this source and completed an axiom audit on 175 declarations. The Lean source checksum is recorded in `SHA256SUMS`.
 
-## Contributions and licenses
+## Contributions and use of AI
 
-Davide Colleluori directed the project and authorized release. OpenAI Codex provided substantial assistance with the mathematics, literature searches, formalization in Lean, and drafting and editing the paper. The manuscript contains a declaration of AI assistance.
+Davide Colleluori directed the project and submitted the result. OpenAI Codex agents developed the derivations and the Lean formalization, and drafted the manuscript. A separate Codex session recompiled the Lean proof and replayed it in the Lean kernel.
+
+## Licenses
 
 The Lean source is available under [Apache 2.0](LICENSE). The manuscript PDF and LaTeX source are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The release includes the full manuscript license and checksums. See `CITATION.cff` for citation details.
